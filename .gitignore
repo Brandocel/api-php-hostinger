@@ -1,0 +1,28 @@
+# Logs y temporales
+*.log
+*.tmp
+*.err
+*.out
+
+# Archivos de credenciales/configuracion local
+*.env
+*.secret
+.keys/
+*.keys.ps1
+*credentials*.ps1
+*passwords*.ps1
+
+# Archivos comprimidos
+*.zip
+*.7z
+*.rar
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# Salida de scripts
+output/
+logs/
+tmp_*/
